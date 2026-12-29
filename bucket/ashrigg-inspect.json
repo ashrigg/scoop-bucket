@@ -1,0 +1,37 @@
+{
+    "version": "1.0.3",
+    "description": "SBOMs and vulnerability reports of container images and projects",
+    "homepage": "https://ashrigg.com/inspect",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://ashrigg.com/terms"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ashrigg/inspect/releases/download/v1.0.3/ashrigg-inspect-1.0.3-x86_64-pc-windows-gnu.zip",
+            "hash": "7995a0dfa1e63f480d9b378ad09b696a34357f910ff8ca633f1d4bc7d26f3d07",
+            "extract_dir": "ashrigg-inspect-1.0.3-x86_64-pc-windows-gnu"
+        }
+    },
+    "bin": [
+        "ashrigg-inspect.exe",
+        [
+            "ashrigg-inspect.exe",
+            "ashi"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/ashrigg/inspect"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ashrigg/inspect/releases/download/v$version/ashrigg-inspect-$version-x86_64-pc-windows-gnu.zip",
+                "extract_dir": "ashrigg-inspect-$version-x86_64-pc-windows-gnu"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
