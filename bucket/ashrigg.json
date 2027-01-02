@@ -1,0 +1,36 @@
+{
+    "version": "1.0.2",
+    "description": "Build OCI images from a project's lockfiles and run them, without a daemon",
+    "homepage": "https://ashrigg.com/ashrigg",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://ashrigg.com/terms"
+    },
+    "notes": "Running containers uses WSL 2. To see what this PC has, run: ashrigg doctor",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ashrigg/ashrigg/releases/download/v1.0.2/ashrigg-windows-x86_64.zip",
+            "hash": "4250450767f8b68c231d2bab947ee74dd06a4676951934c5dff64fd2e3d736e5"
+        }
+    },
+    "bin": [
+        "ashrigg.exe",
+        [
+            "ashrigg.exe",
+            "ashr"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/ashrigg/ashrigg"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ashrigg/ashrigg/releases/download/v$version/ashrigg-windows-x86_64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
